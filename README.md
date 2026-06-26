@@ -183,25 +183,6 @@ In WP Admin: **Products → Edit → Screen options → Custom Fields** to edit 
 
 See [COMMANDS.md](COMMANDS.md) for the full copy-paste command reference (dry runs, single-SKU updates, PEWC resync, debug tools, etc.).
 
----
-
-## Safety notes
-
-- **`config.txt` is gitignored** — keep API keys and passwords local only.
-- Run with `--dry-run` first when trying new flags.
-- `delete_recent_media.py` can remove products and media — read `--help` before using it.
-- Scraping third-party sites: respect their terms of service and robots rules; use this responsibly on catalogs you are authorized to sync.
-
----
-
-## Publishing to GitHub
-
-This folder is a **clean copy** of the project, separate from your local working directory with scraped data and secrets.
-
-To push to your GitHub account ([@Haseeb536](https://github.com/Haseeb536)):
-
-1. Create a new repository on GitHub (e.g. `woocommerce-store-sync`).
-2. From this folder:
 
 ```powershell
 cd github\woocommerce-store-sync

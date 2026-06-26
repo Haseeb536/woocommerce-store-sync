@@ -1,0 +1,42 @@
+# Secrets — never commit real credentials
+config.txt
+.env
+.env.*
+
+# Scraped / generated product data
+furniture_products_*.csv
+furniture_products_*.json
+scraped_data/*
+!scraped_data/.gitkeep
+
+# Local registries (contain site-specific media URLs and IDs)
+downloads_files.json
+downloads_files.json.bak
+product_images.json
+product_images.json.bak
+designer_images.json
+options_images.json
+
+# URL lists (use urls.example.txt as a template)
+all_urls.txt
+test_urls.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# One-off copies / local experiments
+woocommerce_uploader copy.py
+import pymysql.py
